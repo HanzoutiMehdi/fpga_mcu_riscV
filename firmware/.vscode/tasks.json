@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "env": {
+            "PATH": "D:/AMDDesignTools/2026.1/Vitis/gnuwin/bin;${env:PATH}"
+        }
+    },
+    "tasks": [
+        {
+            "label": "Build firmware",
+            "type": "shell",
+            "command": "make",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": "$gcc"
+        },
+        {
+            "label": "Load firmware (JTAG)",
+            "type": "shell",
+            "command": "make load",
+            "problemMatcher": []
+        },
+        {
+            "label": "Clean",
+            "type": "shell",
+            "command": "make clean",
+            "problemMatcher": []
+        }
+    ]
+}

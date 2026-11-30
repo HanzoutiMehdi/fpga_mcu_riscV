@@ -1,0 +1,18 @@
+{
+    "configurations": [
+        {
+            "name": "PicoRV32",
+            "compilerPath": "D:/AMDDesignTools/2026.1/Vitis/gnu/riscv/nt/bin/riscv64-unknown-elf-gcc.exe",
+            "compilerArgs": ["-march=rv32imc_zicsr", "-mabi=ilp32"],
+            "includePath": [
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/bsp",
+                "${workspaceFolder}/../ip/NewIP_1_2/drivers/NewIP_v1_0/src",
+                "${workspaceFolder}/../ip/mRCC_1_0/drivers/mRCC_v1_0/src"
+            ],
+            "cStandard": "gnu11",
+            "intelliSenseMode": "gcc-x86"
+        }
+    ],
+    "version": 4
+}
