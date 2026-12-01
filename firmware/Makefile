@@ -47,7 +47,7 @@ all: $(TARGET).bin $(TARGET).lst
 	$(SIZE) $(TARGET).elf
 
 $(BUILD)/.dir:
-	mkdir.exe -p $(BUILD) || mkdir -p $(BUILD)
+	-mkdir $(BUILD)
 	echo > $@
 
 $(BUILD)/%.o: %.c $(wildcard src/*.h bsp/*.h) | $(BUILD)/.dir
